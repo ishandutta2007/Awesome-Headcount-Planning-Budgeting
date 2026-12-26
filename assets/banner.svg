@@ -1,0 +1,93 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="flowGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.05" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Animated Background Flow Lines -->
+  <path d="M-50 230 C 250 170, 450 270, 750 200 C 950 150, 1100 220, 1250 170" stroke="url(#flowGrad1)" stroke-width="3" fill="none">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M-50 230 C 250 170, 450 270, 750 200 C 950 150, 1100 220, 1250 170;
+              M-50 210 C 250 250, 450 180, 750 220 C 950 180, 1100 190, 1250 210;
+              M-50 230 C 250 170, 450 270, 750 200 C 950 150, 1100 220, 1250 170" />
+  </path>
+  <path d="M-50 90 C 300 40, 500 120, 850 60 C 1000 35, 1120 80, 1250 50" stroke="url(#flowGrad1)" stroke-width="2" fill="none">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite"
+      values="M-50 90 C 300 40, 500 120, 850 60 C 1000 35, 1120 80, 1250 50;
+              M-50 70 C 300 110, 500 50, 850 90 C 1000 65, 1120 50, 1250 80;
+              M-50 90 C 300 40, 500 120, 850 60 C 1000 35, 1120 80, 1250 50" />
+  </path>
+
+  <!-- Animated Floating Nodes (Background) -->
+  <g opacity="0.55">
+    <circle cx="140" cy="70" r="6" fill="#38BDF8" filter="url(#glow)">
+      <animate attributeName="cy" values="70;58;70" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="80" r="7" fill="#C084FC" filter="url(#glow)">
+      <animate attributeName="cy" values="80;94;80" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="235" r="5" fill="#818CF8" filter="url(#glow)">
+      <animate attributeName="cy" values="235;220;235" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="220" cy="240" r="5" fill="#38BDF8" filter="url(#glow)">
+      <animate attributeName="cy" values="240;252;240" dur="5.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Corner Pills (Background, away from center text) -->
+  <g opacity="0.25">
+    <rect x="40" y="32" width="110" height="24" rx="12" fill="#38BDF8">
+      <animate attributeName="x" values="40;52;40" dur="6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1030" y="242" width="130" height="24" rx="12" fill="#C084FC">
+      <animate attributeName="x" values="1030;1015;1030" dur="7s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Protected by high-contrast backdrop) -->
+  <g>
+    <rect x="140" y="68" width="920" height="164" rx="14" fill="#0B1120" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+    <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#accentGrad)" letter-spacing="0.5">
+      Awesome Headcount Planning &amp; Budgeting
+    </text>
+    <text x="600" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#E2E8F0">
+      Curated SaaS Platforms &amp; Open-Source Projects for Workforce Planning,
+    </text>
+    <text x="600" y="204" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">
+      Compensation Modeling, Dynamic Org Charts &amp; FP&amp;A Scenario Forecasting
+    </text>
+  </g>
+</svg>
