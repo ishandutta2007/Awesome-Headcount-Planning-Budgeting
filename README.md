@@ -73,91 +73,91 @@ The global workforce management and headcount planning software market is estima
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   ⚙️ Fair-code self-hostable workflow automation engine orchestrating new-hire requisition approval chains (Hiring Manager -> Finance -> HR) and pushing approved headcount slots to ATS tools.
 
-- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   📝 AGPL-3.0 open-source Notion alternative providing self-hosted workspaces, relational tables, and Kanban boards for collaborative annual headcount planning and department capacity docs.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   📈 Apache-2.0 enterprise BI platform featuring Row-Level Security (RLS) for building department budget vs. actuals dashboards, hiring velocity charts, and compensation rollups.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   🗃️ AGPL-3.0 open-source Airtable alternative enabling Finance and HR teams to collaborate on requisition trackers, salary bands, and hiring timelines with role permissions and webhooks.
 
-- **[Odoo Community (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   🏢 LGPL-3.0 modular open-source ERP and HCM suite uniting job position headcount targets, recruitment pipelines, employee contracts, and analytic accounting budgets.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   📊 AGPL-3.0 self-service BI and reporting platform enabling department leaders and FP&A analysts to explore planned vs. actual headcount spend without writing SQL.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   🐍 Apache-2.0 Python framework for rapidly building interactive headcount scenario calculators, compensation band explorers, and executive hiring dashboards.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   🦆 MIT-licensed high-performance in-process analytical SQL database ideal for running rapid multi-scenario headcount simulations and joining HRIS, ATS, and ERP Parquet/CSV snapshots locally.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   💼 GPL-3.0 open-source ERP featuring cost-center budget variance, department-level expense tracking, and financial consolidation.
 
-- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   ⚡ MIT-licensed lightning-fast DataFrame library in Rust/Python for modeling large-scale workforce compensation, payroll tax projections, and multi-year hiring scenarios.
 
-- **[Budibase (`budibase/budibase`)](https://github.com/budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
+- **[Budibase (`budibase/budibase`)](https://github.com/budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
   🧱 GPL-3.0 open-source low-code platform for building internal headcount requisition portals, manager approval workflows, and compensation review apps.
 
-- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   📓 Apache-2.0 reactive Python notebook enabling FP&A analysts to build interactive hiring-plan sliders and cash-runway sensitivity calculators.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   🔄 ELv2 open-source ELT pipelines syncing live employee rosters (BambooHR, Workday, Rippling), open requisitions (Greenhouse, Lever), and ERP actuals (NetSuite, Xero, QuickBooks).
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   🧊 Apache-2.0 open-source semantic layer and multidimensional caching engine centralizing workforce planning KPIs (ARR per FTE, fully loaded comp, burn rate) across BI apps and spreadsheets.
 
-- **[dbt-core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt-core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   🔧 Apache-2.0 data transformation framework for turning raw HRIS, ATS, and general ledger tables into clean dimensional workforce planning models (`fct_headcount_plan_vs_actual`).
 
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   🛡️ MIT-licensed PII anonymization toolkit for automatically masking individual employee names and identifiers when sharing department-level compensation forecasts.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   📋 Apache-2.0 modern relational spreadsheet-database hybrid with Python formula support, granular Row-Level Security (RLS) per department head, and interactive dashboard views ideal for collaborative headcount plans.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   💰 AGPL-3.0 open-source accounting platform providing department expense tracking and budget vs. actuals financial reporting.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   👥 GPL-3.0 100% open-source HR and payroll suite featuring Staffing Plans (department headcount & budget limits), Job Opening requisitions, and salary structures.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   📄 MIT-licensed BI-as-code framework turning SQL queries and Markdown into reproducible monthly board-level Headcount & Budget Variance packages powered by DuckDB WASM.
 
-- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
+- **[Baserow (`bram2w/baserow`)](https://github.com/bram2w/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white)](https://github.com/bram2w/baserow/stargazers)  
   🗄️ MIT-licensed open-source no-code database for collaborative requisition tracking, salary band tables, and hiring timelines.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   💡 MIT-licensed open-source Looker alternative built natively on dbt allowing FP&A and people-analytics engineers to define governed fully-loaded headcount metrics in YAML.
 
-- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   🐍 Apache-2.0 Python-first data load tool for building lightweight, version-controlled pipelines from HRIS and ATS APIs into your FP&A warehouse.
 
-- **[IronCalc (`ironcalc/IronCalc`)](https://github.com/ironcalc/IronCalc)** [![GitHub stars](https://img.shields.io/github/stars/ironcalc/IronCalc?style=social&color=white)](https://github.com/ironcalc/IronCalc/stargazers)  
+- **[IronCalc (`ironcalc/IronCalc`)](https://github.com/ironcalc/IronCalc)** [![GitHub_Stars](https://img.shields.io/github/stars/ironcalc/IronCalc?style=social&color=white)](https://github.com/ironcalc/IronCalc/stargazers)  
   🧮 MIT / Apache-2.0 modern, embeddable open-source spreadsheet calculation engine written in Rust (with WebAssembly/Python bindings) for building high-speed browser-based FP&A and headcount models.
 
-- **[Ethercalc (`audreyt/ethercalc`)](https://github.com/audreyt/ethercalc)** [![GitHub stars](https://img.shields.io/github/stars/audreyt/ethercalc?style=social&color=white)](https://github.com/audreyt/ethercalc/stargazers)  
+- **[Ethercalc (`audreyt/ethercalc`)](https://github.com/audreyt/ethercalc)** [![GitHub_Stars](https://img.shields.io/github/stars/audreyt/ethercalc?style=social&color=white)](https://github.com/audreyt/ethercalc/stargazers)  
   📑 Self-hosted multi-user web spreadsheet for collaborative department headcount intake and quick budget modeling.
 
-- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   🧑‍💼 LGPL-2.1 self-hosted Django HRMS connecting open job requisitions, department structures, salary grades, and payroll actuals in a unified web and mobile platform.
 
-- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+- **[d3-org-chart (`bumbeishvili/org-chart`)](https://github.com/bumbeishvili/org-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
   🌳 MIT-licensed highly customizable D3.js organizational chart library powering interactive, zoomable, drag-and-drop hierarchy and planned-hire scenario visualizations (ChartHop-style UIs).
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   ⚖️ AGPL-3.0 rules-as-code calculation engine enabling FP&A and payroll teams to model statutory employer payroll taxes, social-security contributions, and fully loaded employee cost multipliers across countries.
 
-- **[Nextcloud Tables (`nextcloud/tables`)](https://github.com/nextcloud/tables)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/tables?style=social&color=white)](https://github.com/nextcloud/tables/stargazers)  
+- **[Nextcloud Tables (`nextcloud/tables`)](https://github.com/nextcloud/tables)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/tables?style=social&color=white)](https://github.com/nextcloud/tables/stargazers)  
   🗂️ AGPL-3.0 structured table app for Nextcloud enabling self-hosted department headcount intake forms and approval lists.
 
 ## ⭐ Star History
